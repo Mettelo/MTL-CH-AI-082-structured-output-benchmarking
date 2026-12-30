@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    [
+      "data/raw/usgs_events.csv",
+      "csv",
+      50,
+      [
+        "id",
+        "time",
+        "mag",
+        "depth",
+        "place"
+      ],
+      "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2025-01-01&endtime=2025-01-08&minmagnitude=2.5&orderby=time-asc"
+    ],
+    [
+      "data/samples/event_schema.json",
+      "json",
+      1,
+      [
+        "properties",
+        "required"
+      ]
+    ],
+    [
+      "data/samples/example_case.json",
+      "json",
+      1,
+      []
+    ]
+  ]
+}

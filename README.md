@@ -14,6 +14,7 @@ Which small local model, if either, should be used for a controlled structured-o
 Two local models, one schema, at least 50 distinct USGS event records; 10 development and 40 held-out events. Build templated text using factual fields; these are derived benchmark inputs, not real incident narratives. Do not make earthquake predictions.
 
 ## Start here
+- **[Participant checklist — follow in order](project/PARTICIPANT_CHECKLIST.md)**: input validation, work sequence, evidence contract and success gate. 
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
@@ -46,7 +47,7 @@ Follow [practical walkthrough](project/PRACTICAL_WALKTHROUGH.md) and [requiremen
 | D3 | outputs/raw_responses.jsonl; outputs/metrics.csv | Two models × ≥40 held-out cases with parse/schema/field results, latency, raw output and repeat run IDs. |
 | D4 | reports/recommendation.md | Comparison, errors by field, failure examples and release/no-release decision. |
 
-See [detailed handover requirements](project/DELIVERABLES.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
+See [detailed handover requirements](project/DELIVERABLES.md) and [exact output fields and blank schemas](templates/OUTPUT_CONTRACT.md). An editable application, code or workbook and actual test evidence are required; screenshots alone do not qualify.
 
 ## Success criteria
 | ID | Acceptance evidence |

@@ -21,3 +21,7 @@ D1: source/fixture version, rights, retrieval date/hash, observed counts, stakeh
 Equivalent editable formats acceptable if mapped explicitly. Do not commit external raw data unless rights permit redistribution and Mettelo approves; use source manifest and retrieval instructions.
 
 **Derived-data handover:** data/processed is ignored by default to avoid accidentally publishing source-derived personal or restricted data. For a small approved non-sensitive derived artefact, explicitly add it with `git add -f data/processed/<filename>` only after rights/checks; otherwise provide the manifest, schema, small permitted example and reproducible processing command instead. Do not force-add an entire raw or processed directory.
+
+## Exact submission evidence
+
+Use the [output contract](../templates/OUTPUT_CONTRACT.md) and blank CSV headers. At least 80 primary held-out attempts plus 20 repeat attempts; all failures in denominator. ≥95% schema-valid and ≥90% exact records for proposed pilot; no-pilot is valid if below threshold. Verify 5 raw-to-gold mappings.

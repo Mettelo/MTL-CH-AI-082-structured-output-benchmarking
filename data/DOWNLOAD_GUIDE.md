@@ -2,6 +2,12 @@
 
 Start here before implementation. Source links are publisher-listed or constructed from official documented API queries. Not every binary/API endpoint has been end-to-end downloaded by Mettelo; open and check actual inputs before commencing.
 
+## Recommended acquisition and readiness
+
+**Alternative interactive route:** [USGS earthquake search](https://earthquake.usgs.gov/earthquakes/search/). Custom dates 2025-01-01 through 2025-01-08 UTC, worldwide, minimum magnitude 2.5; select CSV and save as usgs_events.csv. If insufficient distinct eligible events, use documented extension before split.
+
+Live publisher dataset is required; if request fails use alternative in data guide. No unrelated substitutes. Run `python scripts/check_inputs.py --download` from repository root. The optional helper checks format, field names, minimum record counts and hashes without overwriting. --download attempts only the listed official endpoints and does not certify availability. --prepare copies/builds local publisher inputs. See [participant checklist](../project/PARTICIPANT_CHECKLIST.md). When actual source cannot open, stop and use documented publisher alternatives.
+
 ## Required inputs
 USGS event records: fixed January 1–7 2025 UTC, magnitude ≥2.5 (use all matches or deterministic 50–100 sample). Real event observations; text generated mechanically from raw data. No labelled LLM output bundled.
 
