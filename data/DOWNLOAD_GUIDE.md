@@ -4,6 +4,8 @@ Start here before implementation. Source links are publisher-listed or construct
 
 ## Recommended acquisition and readiness
 
+[Latest data-readiness review](READINESS_STATUS.md) — verified checks and outstanding external transfer status.
+
 **Alternative interactive route:** [USGS earthquake search](https://earthquake.usgs.gov/earthquakes/search/). Custom dates 2025-01-01 through 2025-01-08 UTC, worldwide, minimum magnitude 2.5; select CSV and save as usgs_events.csv. If insufficient distinct eligible events, use documented extension before split.
 
 Live publisher dataset is required; if request fails use alternative in data guide. No unrelated substitutes. Run `python scripts/check_inputs.py --download` from repository root. The optional helper checks format, field names, minimum record counts and hashes without overwriting. --download attempts only the listed official endpoints and does not certify availability. --prepare copies/builds local publisher inputs. See [participant checklist](../project/PARTICIPANT_CHECKLIST.md). When actual source cannot open, stop and use documented publisher alternatives.
