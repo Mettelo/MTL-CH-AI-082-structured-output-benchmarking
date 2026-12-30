@@ -5,6 +5,16 @@ This is step-by-step guidance, not completed solution code. Two local models, on
 ## Phase 0 — make inputs ready
 Open example_case.json, then event_schema.json. The fictional example is for format only; actual benchmark must be built from acquired USGS observations. Complete [source manifest](../data/metadata/SOURCE_MANIFEST.md); record file hashes, field mapping and baseline counts before selecting evaluation examples.
 
+### First practical check: inspect the historical CSV
+After downloading, run:
+
+```sh
+python -c "import csv; r=csv.DictReader(open('data/raw/usgs_events.csv',encoding='utf-8-sig')); print(r.fieldnames); print(next(r))"
+python -m pip install jsonschema
+```
+
+Normalize source timestamps to UTC RFC3339 (Z or documented +00:00), preserve missing numeric values as null, and use JSON Schema validation with a format checker (format alone is not enforced by every validator). Create one input string and matching gold record from a real row; compare after parsing. Do not place gold in saved input prompts. Only then run both models with fixed settings and frozen held-out IDs.
+
 ## Phase 1 — Prepare
 
 Download CSV, inspect headers, count nonunique IDs and nulls; deduplicate on event ID with documented rule. Freeze source hash.
