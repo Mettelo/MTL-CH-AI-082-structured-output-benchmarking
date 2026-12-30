@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "utc_time",
+    "magnitude",
+    "depth_km",
+    "place"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "utc_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "magnitude": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "depth_km": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "place": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

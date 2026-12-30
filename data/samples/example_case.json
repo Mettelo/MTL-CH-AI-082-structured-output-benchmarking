@@ -1,0 +1,11 @@
+{
+  "note": "Fictional format example only, not an actual USGS event or evaluation case.",
+  "input": "Event TEST-001 occurred at 2025-01-02T10:00:00Z. Recorded magnitude 3.2; depth 12.4 km; place Example region.",
+  "gold": {
+    "event_id": "TEST-001",
+    "utc_time": "2025-01-02T10:00:00Z",
+    "magnitude": 3.2,
+    "depth_km": 12.4,
+    "place": "Example region"
+  }
+}
