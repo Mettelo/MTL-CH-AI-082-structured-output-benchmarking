@@ -1,7 +1,8 @@
 # Start here — participant checklist
 
 ## 1. Input setup
-Clone the repository or use Code → Download ZIP and extract. Open terminal in folder containing README.md. Live publisher dataset is required; if request fails use alternative in data guide. No unrelated substitutes.
+The mandatory data is already included. Open the repository ZIP or the individual files linked in the [download guide](../data/DOWNLOAD_GUIDE.md). External sources are fallback only.
+Clone the repository or use Code → Download ZIP and extract. Open terminal in folder containing README.md. Use the verified publisher snapshot included in the repository. If missing, use the official fallback in the data guide; no unrelated substitutes.
 
 | Required file | Format | Minimum input count/check |
 | --- | --- | --- |
@@ -10,7 +11,7 @@ Clone the repository or use Code → Download ZIP and extract. Open terminal in 
 | data/samples/example_case.json | json | 1 |
 
 
-Optional Python 3.11+ standard-library helper: `python scripts/check_inputs.py --download`. No packages required for this input check. It opens inputs, checks required fields/counts and prints SHA-256; never overwrites. Non-coding participants can inspect files manually. A failed input check is a blocker; follow [download guide](../data/DOWNLOAD_GUIDE.md). Complete source manifest, including licence and actual counts. **Alternative interactive route:** [USGS earthquake search](https://earthquake.usgs.gov/earthquakes/search/). Custom dates 2025-01-01 through 2025-01-08 UTC, worldwide, minimum magnitude 2.5; select CSV and save as usgs_events.csv. If insufficient distinct eligible events, use documented extension before split.
+Optional Python 3.11+ standard-library helper: `python scripts/check_inputs.py`. No packages required for this input check. It opens inputs, checks required fields/counts and prints SHA-256; never overwrites. Non-coding participants can inspect files manually. A failed input check is a blocker; follow [download guide](../data/DOWNLOAD_GUIDE.md). Complete source manifest, including licence and actual counts. **Alternative interactive route:** [USGS earthquake search](https://earthquake.usgs.gov/earthquakes/search/). Custom dates 2025-01-01 through 2025-01-08 UTC, worldwide, minimum magnitude 2.5; select CSV and save as usgs_events.csv. If insufficient distinct eligible events, use documented extension before split.
 
 
 ## 2. Work sequence

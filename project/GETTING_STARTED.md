@@ -12,7 +12,7 @@ Create your own delivery repository or local copy. Record master commit, tool ve
 
 ## First session (60–90 minutes excluding downloads/setup)
 1. Read [brief](PROJECT_BRIEF.md) and [deliverables](DELIVERABLES.md).
-2. Follow [download guide](../data/DOWNLOAD_GUIDE.md) in order. Make data/raw and data/processed if missing. Complete source manifest.
+2. Open the bundled inputs using the [download guide](../data/DOWNLOAD_GUIDE.md). Run `python scripts/check_inputs.py` from the repository root; complete the source manifest.
 3. Inspect actual fields: id, time, mag, depth, place, latitude, longitude; benchmark input text and gold output with event_id, utc_time, magnitude, depth_km, place; preserve missing values as JSON null, exclude missing required ID/time.
 4. **Checkpoint:** Open example_case.json, then event_schema.json. The fictional example is for format only; actual benchmark must be built from acquired USGS observations.
 5. Save a short evidence note with observed source counts and resolved issues; don't start implementation until required files open.

@@ -18,9 +18,11 @@ Two local models, one schema, at least 50 distinct USGS event records; 10 develo
 - [Data download and access guide](data/DOWNLOAD_GUIDE.md) — exact files, direct and alternative routes, local paths, rights and data readiness checks.
 - [Getting started](project/GETTING_STARTED.md) — prerequisites, setup and first checkpoint.
 
+**Data ready to use:** [usgs_events.csv](data/raw/usgs_events.csv). Download the whole repository via **Code → Download ZIP**, extract it, and run `python scripts/check_inputs.py` from the extracted folder. 591 distinct USGS events (1–7 January 2025 UTC; minimum magnitude 2.5); 111,554 bytes. Original `query.csv` retained unchanged. See [data readiness](data/READINESS_STATUS.md) and [download guide](data/DOWNLOAD_GUIDE.md).
+
 **Data:** USGS event records: fixed January 1–7 2025 UTC, magnitude ≥2.5 (use all matches or deterministic 50–100 sample). Real event observations; text generated mechanically from raw data. No labelled LLM output bundled.
 
-- [USGS fixed historical CSV](https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2025-01-01&endtime=2025-01-08&minmagnitude=2.5&orderby=time-asc) — [alternative](https://earthquake.usgs.gov/fdsnws/event/1/); save as `data/raw/usgs_events.csv`.
+- Publisher fallback: [USGS fixed historical CSV](https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2025-01-01&endtime=2025-01-08&minmagnitude=2.5&orderby=time-asc) — [alternative](https://earthquake.usgs.gov/fdsnws/event/1/); save as `data/raw/usgs_events.csv`.
 - [event_schema.json](data/samples/event_schema.json)
 - [example_case.json](data/samples/example_case.json)
 
@@ -63,7 +65,7 @@ See [detailed handover requirements](project/DELIVERABLES.md) and [exact output 
 Targets are assessment/pilot criteria, not achieved outcomes. A transparent below-target evaluation can satisfy the challenge if evidence is complete and release is not recommended. See [acceptance criteria](project/ACCEPTANCE_CRITERIA.md) and [rubric](project/ASSESSMENT_RUBRIC.md).
 
 ## Suggested schedule
-Session 1: download and inspect; sessions 2–3: implement minimum workflow; sessions 4–5: test/reconcile; final session: recommendation, demo and self-assessment.
+Session 1: open and inspect bundled data; sessions 2–3: implement minimum workflow; sessions 4–5: test/reconcile; final session: recommendation, demo and self-assessment.
 
 ## Resources
 - [USGS CSV field descriptions](https://earthquake.usgs.gov/earthquakes/feed/v1.0/csv.php)
